@@ -1,6 +1,6 @@
 addSbtPlugin("org.wartremover" % "sbt-wartremover" % "3.6.3")
 
-addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.4")
+addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.5")
 
 addSbtPlugin("ch.epfl.scala" % "sbt-version-policy" % "3.4.0")
 
